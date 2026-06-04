@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "GraphView"
 include(":app")
+include(":GraphView")
